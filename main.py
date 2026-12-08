@@ -45,7 +45,8 @@ ENTRY = (
 )
 
 MIN_CHARS = 1
-MAX_CHARS = 200
+# Gate allows 200; stay at 199 to also satisfy the "under 200" wording.
+MAX_CHARS = 199
 
 
 def problems(text):
